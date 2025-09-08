@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const environment = {\n  production: false,\n  apiUrl: 'http://localhost:3000',\n  auth: {\n    domain: 'dev-0174hi84fg18hu76.us.auth0.com',\n    clientId: 'dhvTyPlx7Xr5sjl9fIAcwZYv0igdHL1s',\n    audience: 'https://recipes-api'\n  }\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
